@@ -40,6 +40,10 @@ This MCP server integrates with the Climatiq API to provide carbon emission calc
 
 - **climate-impact-explanation**: Generate natural language explanations about the climate impact of specific emission calculations
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/jagan-shanmugam-climatiq-mcp-server).
+
 ## Installation
 
 ### From Source
